@@ -1,0 +1,14 @@
+{
+  "name": "qa-squad-solicita-reembolso",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dia1.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
