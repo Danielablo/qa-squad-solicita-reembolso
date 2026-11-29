@@ -3,6 +3,8 @@
 
 Este repositório contém a suíte completa de testes automatizados (API e Web) desenvolvida com **Playwright** e **JavaScript**, cobrindo o fluxo de solicitação e validação de reembolso da Squad.
 
+![Playwright Tests](https://github.com/Danielablo/qa-squad-solicita-reembolso/actions/workflows/playwright.yml/badge.svg)
+
 ## 🚀 Tecnologias Utilizadas
 - **Node.js** (Ambiente de execução)
 - **Playwright** (Framework de automação de testes)
