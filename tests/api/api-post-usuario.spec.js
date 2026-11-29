@@ -3,6 +3,7 @@ const { test, expect } = require('@playwright/test');
 
 // 1. Crie o objeto novoUsuario com name, username e email
 test('Deve cadastrar um novo usuário via API (POST)',     
+    { tag: ['@smoke', '@api'] },
     async ({ request }) => {
     const novoUsuario = {
         name:'Daniela',

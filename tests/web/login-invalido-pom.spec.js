@@ -3,7 +3,9 @@ const { test, expect } = require('@playwright/test');
 const { LoginPage } = require('../../pages/LoginPage');
 const dados = require('../../fixtures/dados-teste');
 
-test('Deve validar erro de senha inválida usando POM', async ({ page }) => {
+test('Deve validar erro de senha inválida usando POM', {
+    tag: ['@regressao', '@web'],
+}, async ({ page }) => {
     const loginPage = new LoginPage(page);
 
     await loginPage.acessar();
