@@ -26,11 +26,14 @@ export default defineConfig({
   reporter: 'html',
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
-    /* Base URL to use in actions like `await page.goto('')`. */
-    // baseURL: 'http://localhost:3000',
-
-    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
+    /* Grava o rastro completo (rede + tela + passos) na primeira retentativa de falha */
     trace: 'on-first-retry',
+
+    /* Tira um print automaticamente sempre que um teste falhar */
+    screenshot: 'only-on-failure',
+
+    /* Grava um vídeo da execução sempre que um teste falhar */
+    video: 'retain-on-failure',
   },
 
   /* Configure projects for major browsers */
